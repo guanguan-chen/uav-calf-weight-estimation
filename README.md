@@ -16,14 +16,13 @@ src/
 ```
 
 ## Data
-
-The images are archived on Zenodo: **DOI: [10.5281/zenodo.25427856](https://doi.org/10.5281/zenodo.25427856)**
+The images are archived on Zenodo: **DOI: [10.5281/zenodo.25427853](https://doi.org/10.5281/zenodo.25427853)**
 
 | Archive     | Content                   | Size    |
 |-------------|---------------------------|---------|
-| `rgb.zip`   | RGB frames                | 7.5 GB  |
-| `depth.zip` | 16-bit depth maps (PNG)   | 1.4 GB  |
-| `masks.zip` | Binary segmentation masks | 44 MB   |
+| `rgb.zip`   | RGB frames                | 8.0 GB  |
+| `depth.zip` | 16-bit depth maps (PNG)   | 1.5 GB  |
+| `masks.zip` | Binary segmentation masks | 35.3 MB |
 
 Download the three archives into the repository root and extract them:
 
