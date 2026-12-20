@@ -131,4 +131,6 @@ All animal procedures were approved by the Penn State Institutional Animal Care 
 
 ## Contact
 
+K. -l Chen, kqc5963@psu.edu
+L. Palazzetti, ljp5812@psu.edu
 E. Casella, casella@psu.edu
