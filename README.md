@@ -129,6 +129,10 @@ Each run creates a folder in `experiments/` containing:
 
 All animal procedures were approved by the Penn State Institutional Animal Care and Use Committee (protocol PROTO202503038).
 
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 ## Contact
 
 K. -l Chen, kqc5963@psu.edu
